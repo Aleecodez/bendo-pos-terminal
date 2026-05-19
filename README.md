@@ -1,44 +1,22 @@
-# vue-Bendo Pos
+ Bendo POS - Sales Terminal Frontend Task
 
-This template should help get you started developing with Vue 3 in Vite.
+This is my submission for the Bendo POS Africa Internship assessment. I built a simple, responsive retail sales page using Vue.js that matches Bendo's actual branding and colors.
 
-## Recommended IDE Setup
+  Live Demo
+[ View the live interactive terminal here](https://bendo-pos-terminal.vercel.app/)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+  How I Built It
+- Frontend Framework: Vue.js (using the Options API) to handle the page state and cart logic.
+- Styling: Custom vanilla CSS. I didn't use any external UI frameworks (like Bootstrap or Tailwind) because I wanted to keep the code light and show that I can build clean, responsive layouts from scratch using CSS Grid and Flexbox.
+- Branding: Added the official Bendo logo and used the brand's primary green colors to make it look like a native Bendo tool.
 
-## Recommended Browser Setup
+ Key Features
+1. Search Bar:Cashiers can search for items by name or category in real-time. I also styled it using a clean, custom `icon-search.svg` icon.
+2. Live Inventory Management: When you click "Add to Order," the stock count drops immediately on the dashboard. If you increase, decrease, or delete an item in the cart, the stock updates automatically.
+3. Cart & Checkout Simulation: Calculates the subtotal and total instantly, handles out-of-stock limits, and clears the cart when you click the "Pay" button.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Local Setup Instructions
+```bash
+# Clone the repository
+git clone [https://github.com/Aleecodez/bendo-pos-terminal](https://github.com/Aleecodez/bendo-pos-terminal)
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
